@@ -1,0 +1,10 @@
+{
+  "name": "sprite-dev",
+  "private": true,
+  "packageManager": "pnpm@12.29.0",
+  "scripts": {
+    "dev": "pnpm --filter home dev",
+    "build": "pnpm --filter home build",
+    "preview": "pnpm --filter home preview"
+  }
+}
