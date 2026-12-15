@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "cdev": "PORT=$(node scripts/get-free-port.mjs) && vite --host 127.0.0.1 --port \"$PORT\" --strictPort --base \"/vite:$PORT/\"",
+    "sdev": "vite-dev",
     "build": "tsc -b && vite build",
     "preview": "vite preview"
   },
