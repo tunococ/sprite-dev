@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "sdev": "vite-dev",
+    "rdev": "vite --config vite.remote.config.js",
     "build": "tsc -b && vite build",
     "preview": "vite preview"
   },
